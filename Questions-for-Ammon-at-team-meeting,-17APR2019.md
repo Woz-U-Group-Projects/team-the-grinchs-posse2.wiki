@@ -16,4 +16,5 @@
 3. This also applies to the list of gifts for each user. Since we are not using hard-coded Angular, data, do `*ngFor="user of users"` and `*ngFor="gift of gifts"` even work when fetching data from the database?
 <br>
 4. Do we need to code these routes in Express, or are they already there?
+<br>
 5. When registering as a new user, the database does not seem to register it right away, and the newly registered user actually is not registered.
