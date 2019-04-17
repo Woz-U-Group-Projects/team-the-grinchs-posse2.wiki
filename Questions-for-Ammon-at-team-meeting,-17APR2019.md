@@ -1,5 +1,3 @@
-<h1>Questions for Ammon at team meeting, 17APR2019</h1>
-
 <h3>Project-specific Questions</h3>
 1. What is the actual date/time the final project is due?
 <br>
