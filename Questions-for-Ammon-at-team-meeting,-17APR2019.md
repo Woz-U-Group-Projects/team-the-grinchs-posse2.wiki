@@ -11,13 +11,11 @@
 <br>
 2. How do we get Angular to read a list of users, for example
 
-`*ngFor="user of users"` from the database to display to the user?
+`*ngFor="user of users"` from the database to display to the user? These don't seem to separate URL links, but they should be inside the HOME page.
 <br>
 3. This also applies to the list of gifts for each user. Since we are not using hard-coded Angular, data, do `*ngFor="user of users"` and `*ngFor="gift of gifts"` even work when fetching data from the database?
 <br>
-4. Do we need to code these routes in Express, or are they already there?
+4. When registering as a new user, the database does not seem to register it right away, and the newly registered user actually is not registered.
 <br>
-5. When registering as a new user, the database does not seem to register it right away, and the newly registered user actually is not registered.
-<br>
-6. How do we link an Angular form to the database? User's wish list must translate to a new table in the database.
+5. How do we link an Angular form to the database? User's wish list must translate to a new table in the database.
 <br>
