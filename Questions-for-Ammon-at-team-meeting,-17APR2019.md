@@ -3,12 +3,17 @@
 <br>
 2. Confirm that the project demo is not part of our grade?
 <br>
+3. How well does our application need to function to receive a passing grade? All three pieces talk, but it is not smooth yet.
+<br>
+4. What specifically do we need to have in our application for it to be considered working?
 <h3>Code-specific Questions</h3>
 1. How do we get the register fields to clear after a user submits the inputs?
 <br>
-2. How do we get Angular to read a list of users, e.g.,
+2. How do we get Angular to read a list of users, for example
 
-`*ngFor="user of users"`
+`*ngFor="user of users"` from the database to display to the user?
 <br>
-from the database to display to the user?
-
+3. This also applies to the list of gifts for each user. Since we are not using hard-coded Angular, data, do `*ngFor="user of users"` and `*ngFor="gift of gifts"` even work when fetching data from the database?
+<br>
+4. Do we need to code these routes in Express, or are they already there?
+5. When registering as a new user, the database does not seem to register it right away, and the newly registered user actually is not registered.
