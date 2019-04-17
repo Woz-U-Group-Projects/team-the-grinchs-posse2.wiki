@@ -19,8 +19,35 @@
 <br>
 4. When registering as a new user, the database does not seem to register it right away, and the newly registered user actually is not registered. Here are the screenshots to show the progression of registering a new user:
 
+***
+
 ![Register screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Capture.JPG)
 _New user data inputted, prior to `Sign Up` being pressed_
+
+***
+Executing (default): SELECT `userId`, `firstName`, `lastName`, `userName`, `password`, `createdAt`, `updatedAt` FROM `users` AS `users` WHERE `users`.`username` = 'eripley' LIMIT 1;
+Executing (default): INSERT INTO `users` (`userId`,`firstName`,`lastName`,`userName`,`password`,`createdAt`,`updatedAt`) VALUES (DEFAULT,?,?,?,?,?,?);
+3
+Unhandled rejection ReferenceError: auth is not defined
+    at models.users.create.then.createdUser (C:\Users\jesse\Desktop\team-the-grinchs-posse2\routes\users.js:53:27)
+    at tryCatcher (C:\Users\jesse\Desktop\team-the-grinchs-posse2\node_modules\bluebird\js\release\util.js:16:23)
+    at Promise._settlePromiseFromHandler (C:\Users\jesse\Desktop\team-the-grinchs-posse2\node_modules\bluebird\js\release\promise.js:512:31)
+    at Promise._settlePromise (C:\Users\jesse\Desktop\team-the-grinchs-posse2\node_modules\bluebird\js\release\promise.js:569:18)
+    at Promise._settlePromise0 (C:\Users\jesse\Desktop\team-the-grinchs-posse2\node_modules\bluebird\js\release\promise.js:614:10)
+    at Promise._settlePromises (C:\Users\jesse\Desktop\team-the-grinchs-posse2\node_modules\bluebird\js\release\promise.js:694:18)
+    at _drainQueueStep (C:\Users\jesse\Desktop\team-the-grinchs-posse2\node_modules\bluebird\js\release\async.js:138:12)    at _drainQueue (C:\Users\jesse\Desktop\team-the-grinchs-posse2\node_modules\bluebird\js\release\async.js:131:9)
+    at Async._drainQueues (C:\Users\jesse\Desktop\team-the-grinchs-posse2\node_modules\bluebird\js\release\async.js:147:5)
+    at Immediate.Async.drainQueues (C:\Users\jesse\Desktop\team-the-grinchs-posse2\node_modules\bluebird\js\release\async.js:17:14)
+    at runCallback (timers.js:810:20)
+    at tryOnImmediate (timers.js:768:5)
+    at processImmediate [as _immediateCallback] (timers.js:745:5)
+
+POST /users/signup - - ms - -
+
+_Express server code with error messages after pressing `Sign Up` button_
+
+***
+
 
 <br>
 5. How do we link an Angular form to the database? User's wish list must translate to a new table in the database.
