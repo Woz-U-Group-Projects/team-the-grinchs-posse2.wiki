@@ -6,6 +6,8 @@
 3. How well does our application need to function to receive a passing grade? All three pieces talk, but it is not smooth yet.
 <br>
 4. What specifically do we need to have in our application for it to be considered working?
+<br>
+5. Is it realistic to finish the user list and move on to the giftlist and gift tables? Or are we out of time?
 <h3>Code-specific Questions</h3>
 1. How do we get the register fields to clear after a user submits the inputs?
 <br>
