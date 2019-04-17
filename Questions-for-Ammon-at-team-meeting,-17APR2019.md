@@ -17,5 +17,7 @@
 <br>
 4. Do we need to code these routes in Express, or are they already there?
 <br>
-5. When registering as a new user, the database does not seem to register it right away, and the newly registered user actually is not registered. Here are the steps and screenshots to demonstrate this:
+5. When registering as a new user, the database does not seem to register it right away, and the newly registered user actually is not registered.
+<br>
+6. How do we link an Angular form to the database? User's wish list must translate to a new table in the database.
 <br>
