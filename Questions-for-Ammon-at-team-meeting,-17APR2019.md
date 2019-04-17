@@ -17,7 +17,9 @@
 <br>
 3. This also applies to the list of gifts for each user. Since we are not using hard-coded Angular, data, do `*ngFor="user of users"` and `*ngFor="gift of gifts"` even work when fetching data from the database?
 <br>
-4. When registering as a new user, the database does not seem to register it right away, and the newly registered user actually is not registered. Here are the screenshots to show the progression of registering a new user:
+4. How do we link an Angular form to the database? User's wish list must translate to a new table in the database.
+<br>
+5. When registering as a new user, the database does not seem to register it right away, and the newly registered user actually is not registered. Here are the screenshots to show the progression of registering a new user:
 
 ***
 
@@ -56,8 +58,4 @@ _MySQL Workbench; new user (Ellen Ripley) is now visible in database_
 ![successful login with Ellen Ripley's credentials](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Capture4.JPG)
 _Successful login with Ellen Ripley's credentials_
 ***
-## BUT...
-
-<br>
-5. How do we link an Angular form to the database? User's wish list must translate to a new table in the database.
-<br>
+## BUT...How do we get the register screen to switch to the login screen once a new user clicks `Sign Up`?
