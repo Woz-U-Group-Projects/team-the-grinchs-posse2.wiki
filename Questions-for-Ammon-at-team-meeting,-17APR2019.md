@@ -18,10 +18,10 @@
 3. This also applies to the list of gifts for each user. Since we are not using hard-coded Angular, data, do `*ngFor="user of users"` and `*ngFor="gift of gifts"` even work when fetching data from the database?
 <br>
 4. When registering as a new user, the database does not seem to register it right away, and the newly registered user actually is not registered. Here are the screenshots to show the progression of registering a new user:
-<br>
+
 ![Register screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Capture.JPG)
-<br>
 _New user data inputted, prior to `Sign Up` being pressed_
+
 <br>
 5. How do we link an Angular form to the database? User's wish list must translate to a new table in the database.
 <br>
