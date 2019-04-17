@@ -47,7 +47,12 @@ POST /users/signup - - ms - -
 _Express server code with error messages after pressing `Sign Up` button_
 
 ***
-
+![register screen AFTER Sign Up button pressed](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Capture2.JPG)
+_Register screen after `Sign Up` button pressed; note that form data is still present_
+***
+![MySQL Workbench shows new user inputted in database](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Capture3.JPG)
+_MySQL Workbench; new user (Ellen Ripley) is now visible in database_
+***
 
 <br>
 5. How do we link an Angular form to the database? User's wish list must translate to a new table in the database.
