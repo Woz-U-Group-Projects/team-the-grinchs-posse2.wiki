@@ -57,6 +57,8 @@ I had a horribly difficult time getting the MySQL Shell to work and prefer the M
 
 `npm install bcrypt`
 
+`npm install sequelize`
+
 `npm install -g sequelize-auto-migrations`
 
 9. Switch to the client (Angular) directory `cd client` and run `npm install`.
