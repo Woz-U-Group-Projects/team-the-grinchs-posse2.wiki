@@ -2,6 +2,8 @@
 #### The app is now in a separate repo, which Ammon helped piece together from our original repo. Here is the link to the new repo:
 
 [GitHub - team-the-grinchs-posse2](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2)
+
+*Please let me know if you find any errors in these instructions.*
 ***
 #### Here's how to get it working locally (this will be review for most, if not all, of you):
 
@@ -63,4 +65,11 @@ I had a horribly difficult time getting the MySQL Shell to work and prefer the M
 
 `sequelize db:create`
 
-12.
+12. Open up MySQL Workbench. You will see a screen similar to this:
+
+![Workbench Opening Screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench.JPG)
+
+Notice the gray box under 'MySQL Connections.' Yours may or may not say 'gift' and may something like 'MySQL80.' But it should say 'root' underneath the name.
+
+13. Press the gray box:
+
