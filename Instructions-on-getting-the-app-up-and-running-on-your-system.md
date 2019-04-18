@@ -85,5 +85,9 @@ I had a horribly difficult time getting the MySQL Shell to work and prefer the M
 ![Workbench schemas screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench%204.JPG)
 *Notice the database schemas on the left. We will be using 'gift.'*
 
+16. Expand the 'gift' schema until you find the 'users' table. Right click on the 'users' table and select the first option, as seen in this screenshot:
+
+![Workbench 'users' table, select rows](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench%205.png)
+
 
 
