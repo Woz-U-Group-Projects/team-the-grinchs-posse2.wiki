@@ -94,3 +94,12 @@ I had a horribly difficult time getting the MySQL Shell to work and prefer the M
 * This generates a `SELECT * FROM gift.users;` query.
 * In the 'Result Grid' below the query, your table will be empty unless you have already registered new users on the Angular side of things.
 
+17. In the terminal, run `npm start` in the app main directory to start Express.
+
+18. In the terminal, run `ng serve -o` in the `\client` directory to start Angular. It should automatically open a browser window (that's the function of the `-o` or `-open` command appended to the 'ng serve` command).
+
+19. You should be presented with the Angular app. Try to register a user. If successful, you should be redirected to the 'login' screen. Attempt to login.
+
+20. You also should be able to see the user in MySQL Workbench; however, it is important that you need to run the `SELECT * FROM gift.users;` query every time you add a user because the table is not automatically refreshed.
+
+### Holler if you have any questions and/or need clarification on any of this.
