@@ -48,3 +48,15 @@
 `npm install bcrypt`
 
 `npm install -g sequelize-auto-migrations`
+
+8. Switch to the client (Angular) directory `cd client` and run `npm install`.
+
+9. Express and Angular should now have all the necessary dependencies. (Remember, no node modules are stored on GitHub due to size issues so these always have to installed when you first clone a repo to your machine.)
+
+10. Install MySQL is the next step. Bobby wrote a great Wiki on installing this:
+
+[MySQL Installation Guide](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-1:-Install-MySQL-v8.0.x)
+
+I had a horribly difficult time getting the MySQL Shell to work and prefer the MySQL Workbench app (it has a GUI). Ammon recommends Workbench as well, noting that MySQL Shell is very powerful but very difficult to use unless you're extremely competent with the commands.
+
+11. 
