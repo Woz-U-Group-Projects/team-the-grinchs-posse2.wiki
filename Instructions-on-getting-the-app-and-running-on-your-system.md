@@ -3,7 +3,7 @@
 
 [GitHub - team-the-grinchs-posse2](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2)
 ***
-#### Here's how to get it working locally:
+#### Here's how to get it working locally (this will be review for most, if not all of you):
 
 1. Clone the new repo onto your local machine (likely your desktop) from your terminal or command prompt:
 
