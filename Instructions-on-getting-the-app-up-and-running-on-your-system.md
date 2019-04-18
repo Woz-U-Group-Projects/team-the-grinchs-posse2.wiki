@@ -37,4 +37,14 @@
 `git push origin <your branch name goes here>`<br>
 *This takes all the staged changes in the commit and pushes them to your remote branch. Your local and remote branches are now equal.*
 
-6. One more git clarification: the git `pull` command on the command line or in VSC is not the same thing as GitHub's big green button that says "Pull request" or "Compare & pull request." While similar, these do not operate in the same fashion (almost backwards). *Please do not generate a 'Pull request' in GitHub unless you absolutely certain you understand how it works.*
+6. One more git clarification: the git `pull` command on the command line or in VSC is not the same thing as GitHub's big green button that says "Pull request" or "Compare & pull request." While similar, these do not operate in the same fashion (almost backwards). *Please do not generate a 'Pull request' in GitHub unless you are absolutely certain you understand how it works.*
+
+7. Once you have your branch checked out in VSC, open the terminal and switch to the app's main directory (you should automatically be in the app's main directory if you use the terminal window in VSC). Run the following commands:
+
+`npm install`
+
+`npm install jsonwebtoken`
+
+`npm install bcrypt`
+
+`npm install -g sequelize-auto-migrations`
