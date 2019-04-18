@@ -78,5 +78,12 @@ I had a horribly difficult time getting the MySQL Shell to work and prefer the M
 14. Click 'Startup / Shutdown' under 'INSTANCE' in the 'Navigator' window. You should now see the following:
 
 ![Workbench instance screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench%203.JPG)
-*Ensure it says 'running' (in green text, in the main portion of the screen next to the 'Stop Server' button).* 
+*Ensure it says 'running' (in green text, in the main portion of the screen next to the 'Stop Server' button). Start the server if it isn't running.*
+
+15. On the left, under the 'Navigator' window, click 'Schemas' (next to the 'Administration' tab):
+
+![Workbench schemas screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench%204.JPG)
+*Notice the database schemas on the left. We will be using 'gift.'*
+
+
 
