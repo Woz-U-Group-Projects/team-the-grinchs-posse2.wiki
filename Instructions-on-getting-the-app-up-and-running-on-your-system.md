@@ -92,5 +92,5 @@ I had a horribly difficult time getting the MySQL Shell to work and prefer the M
 ![Workbench query screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench%206.JPG)
 
 * This generates a `SELECT * FROM gift.users;` query.
-* In the 'Result Grid' below the query, your database will be empty unless you have already registered new users on the Angular side of things.
+* In the 'Result Grid' below the query, your table will be empty unless you have already registered new users on the Angular side of things.
 
