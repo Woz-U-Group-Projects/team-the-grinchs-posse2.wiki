@@ -1,3 +1,5 @@
+###### by Jesse Lind
+
 ### Our app is up and running: IT WORKS!!
 #### The app is now in a separate repo, which Ammon helped piece together from our original repo. Here is the link to the new repo:
 
