@@ -21,18 +21,20 @@
 
 ![VSC Git icons](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/vsc%20git%202.JPG)
 
-* The branch icon has my branch name `Jesse` next to it.
+* The branch icon has my branch name `Jesse` next to it. **ENSURE this has YOUR branch name and DOES NOT say `Master`!**
 * To the right of the branch is the circular arrows icon. The `0` with a down arrow indicates that my local branch has all commits from my remote branch. The `1` with an up arrow indicates that my local branch has a commit that my remote branch does not have.
 * Pressing the circular arrows icon will push and pull all changes to make my local and remote branches equal.
   * **IMPORTANT:** This is a two-way synchronization. There are multiple other ways to push or pull only, not both.
 
 5. If you are not using VSC for any git changes, here is a review of the three basic git commands we've been using from the command line:
 
-`git add .`
+`git add .`<br>
 *This stages all changes.*
 
-`git commit -m "<type a short message here that describes the changes>"`
+`git commit -m "<type a short message here that describes the changes>"`<br>
 *This takes all staged changes and places them in a commit.*
 
-`git push origin <your branch name goes here>`
+`git push origin <your branch name goes here>`<br>
 *This takes all the staged changes in the commit and pushes them to your remote branch. Your local and remote branches are now equal.*
+
+6. One more git clarification: the git `pull` command on the command line or in VSC is not the same thing as GitHub's big green button that says "Pull request" or "Compare & pull request." While similar, these do not operate in the same fashion (almost backwards). *Please do not generate a 'Pull request' in GitHub unless you absolutely certain you understand how it works.*
