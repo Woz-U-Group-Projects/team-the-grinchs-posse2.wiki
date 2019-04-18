@@ -39,7 +39,13 @@
 
 6. One more git clarification: the git `pull` command on the command line or in VSC is not the same thing as GitHub's big green button that says "Pull request" or "Compare & pull request." While similar, these do not operate in the same fashion (almost backwards). *Please do not generate a 'Pull request' in GitHub unless you are absolutely certain you understand how it works.*
 
-7. Once you have your branch checked out in VSC, open the terminal and switch to the app's main directory (you should automatically be in the app's main directory if you use the terminal window in VSC). Run the following commands:
+7. Install MySQL is the next step. Bobby wrote a great Wiki on installing this:
+
+[MySQL Installation Guide](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-1:-Install-MySQL-v8.0.x)
+
+I had a horribly difficult time getting the MySQL Shell to work and prefer the MySQL Workbench app (it has a GUI). Ammon recommends Workbench as well, noting that MySQL Shell is very powerful but very difficult to use unless you're extremely competent with the commands.
+
+8. Once you have your branch checked out in VSC, open the terminal and switch to the app's main directory (you should automatically be in the app's main directory if you use the terminal window in VSC). Run the following commands:
 
 `npm install`
 
@@ -49,14 +55,12 @@
 
 `npm install -g sequelize-auto-migrations`
 
-8. Switch to the client (Angular) directory `cd client` and run `npm install`.
+9. Switch to the client (Angular) directory `cd client` and run `npm install`.
 
-9. Express and Angular should now have all the necessary dependencies. (Remember, no node modules are stored on GitHub due to size issues so these always have to installed when you first clone a repo to your machine.)
+10. Express and Angular should now have all the necessary dependencies. (Remember, no node modules are stored on GitHub due to size issues so these always have to installed when you first clone a repo to your machine.)
 
-10. Install MySQL is the next step. Bobby wrote a great Wiki on installing this:
+11. Create the database by running this command (`cd..` back to the main app directory, if you're still in `\client`):
 
-[MySQL Installation Guide](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse/wiki/Data-Architecture%E2%80%94Step-1:-Install-MySQL-v8.0.x)
+`sequelize db:create`
 
-I had a horribly difficult time getting the MySQL Shell to work and prefer the MySQL Workbench app (it has a GUI). Ammon recommends Workbench as well, noting that MySQL Shell is very powerful but very difficult to use unless you're extremely competent with the commands.
-
-11. 
+12.
