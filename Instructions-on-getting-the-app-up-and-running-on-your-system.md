@@ -69,7 +69,11 @@ I had a horribly difficult time getting the MySQL Shell to work and prefer the M
 
 ![Workbench Opening Screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench.JPG)
 
-Notice the gray box under 'MySQL Connections.' Yours may or may not say 'gift' and may something like 'MySQL80.' But it should say 'root' underneath the name.
+*Notice the gray box under 'MySQL Connections.' Yours may or may not say 'gift' and may something like 'MySQL80.' But it should say 'root' underneath the name.*
 
-13. Press the gray box:
+13. Press the gray box which opens the following screen:
+
+![Workbench database screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench%202.JPG)
+
+*To the left of the screen, notice the 'Navigator' window and underneath, the two tabs labeled 'Administration' and 'Schemas.'
 
