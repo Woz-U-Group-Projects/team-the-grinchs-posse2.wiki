@@ -84,12 +84,19 @@ I had a horribly difficult time getting the MySQL Shell to work and prefer the M
 ![Workbench instance screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench%203.JPG)
 *Ensure it says 'running' (in green text, in the main portion of the screen next to the 'Stop Server' button). Start the server if it isn't running.*
 
-15. On the left, under the 'Navigator' window, click 'Schemas' (next to the 'Administration' tab):
+15. The top left button on the toolbar creates a new SQL tab for executing queries. Click it. Then, enter the following query:
+
+```DROP USER IF EXISTS 'grinch'@'localhost';
+CREATE USER IF NOT EXISTS 'grinch'@'localhost' IDENTIFIED BY 'posse';
+GRANT ALL PRIVILEGES ON * . * TO 'grinch'@'localhost';
+FLUSH PRIVILEGES;```
+
+16. On the left, under the 'Navigator' window, click 'Schemas' (next to the 'Administration' tab):
 
 ![Workbench schemas screen](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench%204.JPG)
 *Notice the database schemas on the left. We will be using 'gift.'*
 
-16. Expand the 'gift' schema until you find the 'users' table. Right click on the 'users' table and select the first option, as seen in this screenshot:
+17. Expand the 'gift' schema until you find the 'users' table. Right click on the 'users' table and select the first option, as seen in this screenshot:
 
 ![Workbench 'users' table, select rows](https://github.com/Woz-U-Group-Projects/team-the-grinchs-posse2/blob/Jesse/Screenshots/Workbench%205.png)
 
@@ -98,12 +105,12 @@ I had a horribly difficult time getting the MySQL Shell to work and prefer the M
 * This generates a `SELECT * FROM gift.users;` query.
 * In the 'Result Grid' below the query, your table will be empty unless you have already registered new users on the Angular side of things.
 
-17. In the terminal, run `npm start` in the app main directory to start Express.
+18. In the terminal, run `npm start` in the app main directory to start Express.
 
-18. In the terminal, run `ng serve -o` in the `\client` directory to start Angular. It should automatically open a browser window (that's the function of the `-o` or `-open` command appended to the 'ng serve` command).
+19. In the terminal, run `ng serve -o` in the `\client` directory to start Angular. It should automatically open a browser window (that's the function of the `-o` or `-open` command appended to the 'ng serve` command).
 
-19. You should be presented with the Angular app. Try to register a user. If successful, you should be redirected to the 'login' screen. Attempt to login.
+20. You should be presented with the Angular app. Try to register a user. If successful, you should be redirected to the 'login' screen. Attempt to login.
 
-20. You also should be able to see the user in MySQL Workbench; however, it is important that you need to run the `SELECT * FROM gift.users;` query every time you add a user because the table is not automatically refreshed.
+21. You also should be able to see the user in MySQL Workbench; however, it is important that you need to run the `SELECT * FROM gift.users;` query every time you add a user because the table is not automatically refreshed.
 
 ### Holler if you have any questions and/or need clarification on any of this.
