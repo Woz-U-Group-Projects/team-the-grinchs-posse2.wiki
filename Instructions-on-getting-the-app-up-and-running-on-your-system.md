@@ -86,10 +86,10 @@ I had a horribly difficult time getting the MySQL Shell to work and prefer the M
 
 15. The top left button on the toolbar creates a new SQL tab for executing queries. Click it. Then, enter the following query:
 
-```DROP USER IF EXISTS 'grinch'@'localhost';
-CREATE USER IF NOT EXISTS 'grinch'@'localhost' IDENTIFIED BY 'posse';
-GRANT ALL PRIVILEGES ON * . * TO 'grinch'@'localhost';
-FLUSH PRIVILEGES;```
+`DROP USER IF EXISTS 'grinch'@'localhost';`<br>
+`CREATE USER IF NOT EXISTS 'grinch'@'localhost' IDENTIFIED BY 'posse';`<br>
+`GRANT ALL PRIVILEGES ON * . * TO 'grinch'@'localhost';`<br>
+`FLUSH PRIVILEGES;`
 
 16. On the left, under the 'Navigator' window, click 'Schemas' (next to the 'Administration' tab):
 
